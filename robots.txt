@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://anoubl.github.io/portfolio-ahmed-amine-anoubl/sitemap.xml

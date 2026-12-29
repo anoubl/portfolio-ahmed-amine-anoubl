@@ -1,0 +1,23 @@
+{
+  "name": "Ahmed Amine Anoubl | Full Stack Software Engineer",
+  "short_name": "A. Anoubl",
+  "description": "Portfolio of Ahmed Amine Anoubl, Full Stack Engineer in Morocco specializing in Angular and NestJS.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#030712",
+  "theme_color": "#030712",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
